@@ -1,0 +1,75 @@
+================================================================================
+ AUTOMATION TEST - SETUP & NOTES
+================================================================================
+
+--------------------------------------------------------------------------------
+ PREREQUISITES
+--------------------------------------------------------------------------------
+- JDK 11 or higher  (https://adoptium.net)
+- Google Chrome browser (any recent version)
+- Internet connection (first run downloads Maven dependencies ~100MB)
+- Maven is NOT required - the mvnw.cmd wrapper is included
+
+
+--------------------------------------------------------------------------------
+ HOW TO RUN TESTS LOCALLY
+--------------------------------------------------------------------------------
+1. Extract the zip (or clone the repository)
+2. Open a terminal in the project root folder
+3. Run:
+
+   .\mvnw.cmd test
+
+4. After execution, open the HTML report at:
+
+   target\cucumber-html-reports\cucumber-html-reports\overview-features.html
+
+
+--------------------------------------------------------------------------------
+ HOW TO RUN TESTS - HEADLESS vs VISUAL
+--------------------------------------------------------------------------------
+Headless mode (default - Chrome runs in background, no window):
+
+   .\mvnw.cmd test
+
+   or explicitly:
+
+   .\mvnw.cmd test -Dheadless=true
+
+Visual mode (Chrome window opens, useful for debugging):
+
+   .\mvnw.cmd test -Dheadless=false
+
+
+--------------------------------------------------------------------------------
+ ASSUMPTIONS
+--------------------------------------------------------------------------------
+- The target website is https://www.saucedemo.com (publicly available demo site)
+- Credentials are stored in src/test/resources/config.properties
+  (standard_user / secret_sauce - these are the official demo credentials)
+- Tests are designed to run sequentially, not in parallel
+- Chrome is the only supported browser (no cross-browser requirement was stated)
+- The ChromeDriver is managed automatically via WebDriverManager (no manual
+  download needed, it matches the installed Chrome version)
+
+
+--------------------------------------------------------------------------------
+ KEY DESIGN DECISIONS
+--------------------------------------------------------------------------------
+- Page Object Model (POM): Each page has its own class (LoginPage, ProductsPage)
+  keeping test logic separate from UI interaction, making tests easier to maintain
+
+- Cucumber BDD: Scenarios written in plain English (Gherkin) so non-technical
+  stakeholders can read and understand what is being tested
+
+- Incognito mode: Chrome runs in --incognito to prevent the password manager
+  popup from appearing after login, ensuring reliable test execution
+
+- JavaScript clicks: Used for buttons that may be overlapped or not yet
+  interactable, combined with explicit URL-based waits to confirm navigation
+
+- Screenshots on failure: Captured automatically and embedded in the HTML report
+  so failures are immediately visible without needing to rerun
+
+- Single feature file: All scenarios in one file for simplicity given the
+  project scope; would split by feature area at larger scale

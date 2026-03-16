@@ -1,0 +1,7 @@
+com\automationtest\utils\ConfigReader.class
+com\automationtest\AppTest.class
+com\automationtest\pages\ProductsPage.class
+com\automationtest\pages\LoginPage.class
+com\automationtest\stepdefinitions\PurchaseSteps.class
+com\automationtest\runner\TestRunner.class
+com\automationtest\hooks\Hooks.class

@@ -1,0 +1,59 @@
+# Created at 2026-03-16T17:36:24.140
+TestSet has not finished before stream error has appeared >> initializing exit by non-null configuration: DEFAULT
+java.io.EOFException
+	at java.base/java.io.DataInputStream.readInt(DataInputStream.java:398)
+	at org.apache.maven.surefire.booter.MasterProcessCommand.decode(MasterProcessCommand.java:115)
+	at org.apache.maven.surefire.booter.CommandReader$CommandRunnable.run(CommandReader.java:391)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+
+# Created at 2026-03-16T17:36:41.861
+Unexpected IOException with stream:   When I proceed to checkout and fill in the details "Francisco", "Monteiro", and "12345" # com.automationtest.stepdefinitions.PurchaseSteps.iProceedToCheckoutAndFillInTheDetails(java.lang.String,java.lang.String,java.lang.String)
+      org.openqa.selenium.TimeoutException: Expected condition failed: waiting for url to contain "checkout-step-two.html". Current url: "https://www.saucedemo.com/checkout-step-one.html" (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.160, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\FRANCI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53491}, goog:processID: 19348, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53491/devtoo..., se:cdpVersion: 145.0.7632.160, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d610b8e222b8824f5c25967cd9d3f091
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:229)
+	at com.automationtest.pages.ProductsPage.fillCheckoutDetails(ProductsPage.java:51)
+	at com.automationtest.stepdefinitions.PurchaseSteps.iProceedToCheckoutAndFillInTheDetails(PurchaseSteps.java:51)
+	at âœ½.I proceed to checkout and fill in the details "Francisco", "Monteiro", and "12345"(file:///C:/Users/Francisco%20Findmore/Desktop/Findmore/Fishbowl/automation-test/src/test/resources/features/purchase.feature:9)
+
+
+
+# Created at 2026-03-16T17:36:41.865
+Unexpected IOException with stream:   And I complete the purchase                                                             # com.automationtest.stepdefinitions.PurchaseSteps.iCompleteThePurchase()
+
+
+# Created at 2026-03-16T17:36:41.869
+Unexpected IOException with stream:   Then I should see the success message "Thank you for your order!"                       # com.automationtest.stepdefinitions.PurchaseSteps.iShouldSeeTheSuccessMessage(java.lang.String)
+
+
+# Created at 2026-03-16T17:36:41.871
+Unexpected IOException with stream: [main] ERROR com.automationtest.hooks.Hooks - Scenario FAILED: Successful Purchase Flow
+
+
+# Created at 2026-03-16T17:36:41.973
+Unexpected IOException with stream: 
+    Embedding Error_Screenshot [image/png 31419 bytes]
+
+
+
+# Created at 2026-03-16T17:36:41.975
+Unexpected IOException with stream: [main] INFO com.automationtest.hooks.Hooks - Screenshot captured for failed scenario
+
+
+# Created at 2026-03-16T17:36:42.330
+Unexpected IOException with stream: [main] INFO com.automationtest.hooks.Hooks - Browser closed
+
+
+# Created at 2026-03-16T17:36:42.338
+Unexpected IOException: 7,1,Successful Purchase Flow,Successful Purchase Flow(Successful Purchase Flow),null,Expected condition failed: waiting for url to contain "checkout-step-two.html". Current url: "https://www.saucedemo.com/checkout-step-one.html" (tried for 20 second(s) with 500 milliseconds interval)\000ABuild info: version: '4.15.0'\002C revision: '1d14b5521b'\000ASystem info: os.name: 'Windows 11'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '17.0.12'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 145.0.7632.160\002C chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b...\002C userDataDir: C:\005CUsers\005CFRANCI~1\005CAppData\005CL...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:53491}\002C goog:processID: 19348\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:53491/devtoo...\002C se:cdpVersion: 145.0.7632.160\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: d610b8e222b8824f5c25967cd9d3f091,null,Expected condition failed: waiting for url to contain "checkout-step-two.html". Current url: "https://www.saucedemo.com/checkout-step-one.html" (tried for 20 second(s) with 500 milliseconds interval)\000ABuild info: version: '4.15.0'\002C revision: '1d14b5521b'\000ASystem info: os.name: 'Windows 11'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '17.0.12'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 145.0.7632.160\002C chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b...\002C userDataDir: C:\005CUsers\005CFRANCI~1\005CAppData\005CL...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:53491}\002C goog:processID: 19348\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:53491/devtoo...\002C se:cdpVersion: 145.0.7632.160\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: d610b8e222b8824f5c25967cd9d3f091,Expected condition failed: waiting for url to contain "checkout-step-two.html". Current url: "https://www.saucedemo.com/checkout-step-one.html" (tried for 20 second(s) with 500 milliseconds interval)\000ABuild info: version: '4.15.0'\002C revision: '1d14b5521b'\000ASystem info: os.name: 'Windows 11'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '17.0.12'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 145.0.7632.160\002C chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b...\002C userDataDir: C:\005CUsers\005CFRANCI~1\005CAppData\005CL...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:53491}\002C goog:processID: 19348\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:53491/devtoo...\002C se:cdpVersion: 145.0.7632.160\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: d610b8e222b8824f5c25967cd9d3f091,org.openqa.selenium.TimeoutException: \000AExpected condition failed: waiting for url to contain "checkout-step-two.html". Current url: "https://www.saucedemo.com/checkout-step-one.html" (tried for 20 second(s) with 500 milliseconds interval)\000ABuild info: version: '4.15.0'\002C revision: '1d14b5521b'\000ASystem info: os.name: 'Windows 11'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '17.0.12'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 145.0.7632.160\002C chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b...\002C userDataDir: C:\005CUsers\005CFRANCI~1\005CAppData\005CL...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:53491}\002C goog:processID: 19348\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:53491/devtoo...\002C se:cdpVersion: 145.0.7632.160\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: d610b8e222b8824f5c25967cd9d3f091\000A
+
+
+# Created at 2026-03-16T17:36:42.405
+Unexpected IOException: 2,1,org.apache.maven.surefire.junit4.JUnit4Provider,com.automationtest.runner.TestRunner,null,null,null
+
+
